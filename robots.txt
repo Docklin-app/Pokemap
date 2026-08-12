@@ -1,0 +1,9 @@
+# PokéMapping — https://pokemapping.fun/
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://pokemapping.fun/sitemap.xml
+
+# Crawl-delay optional (be nice to shared hosting)
+Crawl-delay: 1
